@@ -47,8 +47,7 @@ export const TopicMapItemForm: FC<TopicMapItemFormProps> = ({
       const updatedItem = newParams.topicMapItems[0];
       const updatedItems =
         params.topicMapItems?.map((item) =>
-          item.id === updatedItem.id ? updatedItem : item,
-        ) ?? [];
+          item.id === updatedItem.id ? updatedItem : item,) ?? [];
 
       const unaffectedArrows =
         params.arrowItems?.filter((arrow) => {

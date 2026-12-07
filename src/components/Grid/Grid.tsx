@@ -206,8 +206,7 @@ export const Grid: FC<GridProps> = ({
         const gridIndicator = document
           .elementsFromPoint(pointerPosition.x, pointerPosition.y)
           .find((element) =>
-            element.classList.contains('h5p-editor-topic-map-grid-indicator'),
-          ) as HTMLElement;
+            element.classList.contains('h5p-editor-topic-map-grid-indicator'),) as HTMLElement;
 
         const gridPosition: Position = {
           x: parseInt(gridIndicator.dataset.x as string, 10),
@@ -852,8 +851,7 @@ export const Grid: FC<GridProps> = ({
       setItems(newItems);
 
       const elements: Array<Element> = items.map((item) =>
-        mapTopicMapItemToElement(item, size, cellSize),
-      );
+        mapTopicMapItemToElement(item, size, cellSize),);
 
       const newOccupiedCells = findOccupiedCells(
         elements,

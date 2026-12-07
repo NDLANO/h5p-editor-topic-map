@@ -385,8 +385,7 @@ export const findConnectedArrows = (
   arrows: Array<ArrowItemType>,
 ): Array<ArrowItemType> => {
   return arrows.filter((arrow) =>
-    [arrow.startElementId, arrow.endElementId].includes(itemId),
-  );
+    [arrow.startElementId, arrow.endElementId].includes(itemId),);
 };
 
 export const gridToPercentage = (

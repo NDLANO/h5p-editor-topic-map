@@ -46,8 +46,7 @@ export const ArrowItemForm: FC<ArrowItemFormProps> = ({
       const updatedItem = newParams.arrowItems[0];
       const updatedItems =
         params.arrowItems?.map((item) =>
-          item.id === updatedItem.id ? updatedItem : item,
-        ) ?? [];
+          item.id === updatedItem.id ? updatedItem : item,) ?? [];
 
       onSave({
         ...newParams,

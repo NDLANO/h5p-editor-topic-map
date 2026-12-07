@@ -47,8 +47,7 @@ export const MapEditorView: FC<MapEditorViewProps> = ({
   );
   const [editedArrow, setEditedArrow] = useState<string | null>(null);
   const updateGrid = useRef((newItems: TopicMapItemType[]): void =>
-    updateGrid.current(newItems),
-  );
+    updateGrid.current(newItems),);
 
   const setActive = (newValue: ToolbarButtonType | null): void => {
     setActiveTool(newValue);
